@@ -1,0 +1,15 @@
+target,model,best_params,inner_cv_mse
+CS,LR,{},5.670839698286724
+CS,SVM,"{""model__C"": 100, ""model__epsilon"": 0.01, ""model__gamma"": 0.1}",5.148403935073591
+CS,DT,"{""model__max_depth"": 3, ""model__min_samples_leaf"": 1}",9.872083333333336
+CS,RF,"{""model__max_depth"": 4, ""model__min_samples_leaf"": 1}",9.790229856666654
+CS,GB,"{""model__learning_rate"": 0.1, ""model__max_depth"": 1}",7.807665741698793
+CS,XGBoost,"{""model__learning_rate"": 0.1, ""model__max_depth"": 2}",10.099467626639518
+CS,MLP,"{""model__alpha"": 0.1, ""model__hidden_layer_sizes"": [8]}",8.711528534469586
+STS,LR,{},0.05151667296548247
+STS,SVM,"{""model__C"": 10, ""model__epsilon"": 0.1, ""model__gamma"": 0.1}",0.050754531326926595
+STS,DT,"{""model__max_depth"": 3, ""model__min_samples_leaf"": 1}",0.06281666666666669
+STS,RF,"{""model__max_depth"": 4, ""model__min_samples_leaf"": 1}",0.061991266666666545
+STS,GB,"{""model__learning_rate"": 0.1, ""model__max_depth"": 1}",0.054941548383851985
+STS,XGBoost,"{""model__learning_rate"": 0.1, ""model__max_depth"": 2}",0.06406721549776422
+STS,MLP,"{""model__alpha"": 0.01, ""model__hidden_layer_sizes"": [8, 8]}",0.03191833252901576

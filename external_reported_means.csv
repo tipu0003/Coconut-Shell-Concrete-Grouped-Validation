@@ -1,0 +1,9 @@
+source,source_table,mix,nominal_replacement_pct,age_days,CS,FS,STS,CA_kg_m3,shell_kg_m3,cement_kg_m3,fine_aggregate_kg_m3,free_wc
+Yerramala and Ramachandrudu (2012),"Tables 3 and 4, pp. 30–31",M1,0,7,11.11,,0.76,1170.0,0.0,300,750,0.6
+Yerramala and Ramachandrudu (2012),"Tables 3 and 4, pp. 30–31",M1,0,28,22.33,,2.39,1170.0,0.0,300,750,0.6
+Yerramala and Ramachandrudu (2012),"Tables 3 and 4, pp. 30–31",M2,10,7,5.16,,0.95,1053.0,117.0,300,750,0.6
+Yerramala and Ramachandrudu (2012),"Tables 3 and 4, pp. 30–31",M2,10,28,13.56,,1.51,1053.0,117.0,300,750,0.6
+Yerramala and Ramachandrudu (2012),"Tables 3 and 4, pp. 30–31",M3,15,7,7.29,,0.95,994.5,175.5,300,750,0.6
+Yerramala and Ramachandrudu (2012),"Tables 3 and 4, pp. 30–31",M3,15,28,12.56,,1.35,994.5,175.5,300,750,0.6
+Yerramala and Ramachandrudu (2012),"Tables 3 and 4, pp. 30–31",M4,20,7,7.82,,0.76,936.0,234.0,300,750,0.6
+Yerramala and Ramachandrudu (2012),"Tables 3 and 4, pp. 30–31",M4,20,28,9.33,,1.15,936.0,234.0,300,750,0.6

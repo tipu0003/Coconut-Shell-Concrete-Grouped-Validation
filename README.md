@@ -1,2 +1,8 @@
-# Coconut-Shell-Concrete-Grouped-Validation
-Reproducibility data and code for mixture-grouped strength prediction and independent literature validation of coconut shell aggregate concrete
+# Coconut shell aggregate concrete: grouped-validation evidence
+
+This repository contains the data summaries, code, predictions, metrics, selected hyperparameters, SHAP contributions, approximate ANOVA, and figures for the exploratory strength-modelling analysis. The experimental dataset comprises 12 reported mix–age means (four mixtures, three ages), with reported standard deviations. It does not reconstruct raw individual specimen observations or substantiate a 536-record pooled literature dataset. Primary laboratory records and actual batch quantities require author verification.
+
+The independent test dataset comprises eight observations from Yerramala, A., & Ramachandrudu, C. (2012). Properties of concrete with coconut shells as aggregate replacement. International Journal of Engineering Inventions, 1(6), 21–31. Tables 3–4, pp. 30–31. [Source](https://ijeijournal.com/papers/v1i6/D0162131.pdf). Four OPC-only mixtures at ages 7 and 28 days are included. Flexural strength was not reported. No missing outcomes are imputed. The published data are not used for model fitting or tuning.
+
+Run with Python 3.12: `python -m pip install -r requirements.txt`, then `python reproduce.py`. The script performs nested leave-one-mix-out validation, grouped tuning, training-only min-max scaling, independent-study evaluation, CPI calculation, held-out XGBoost TreeSHAP, and approximate ANOVA from reported rounded means/SDs (assuming three independent replicates per cell). Errors and SHAP values are in MPa except MSE (MPa²) and MAPE (%). Residual = prediction − observation. All results are exploratory and do not establish general applicability. No confidential manuscript or reviewer correspondence is included.
+The archived outputs are from the Windows Python 3.12 run using the pinned versions. L-BFGS convergence may vary slightly across operating systems and BLAS implementations; use the archived predictions for the reported metrics.

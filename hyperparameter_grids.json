@@ -1,0 +1,77 @@
+{
+  "LR": {},
+  "SVM": {
+    "C": [
+      1,
+      10,
+      100
+    ],
+    "gamma": [
+      "scale",
+      0.1
+    ],
+    "epsilon": [
+      0.01,
+      0.1
+    ]
+  },
+  "DT": {
+    "max_depth": [
+      1,
+      2,
+      3
+    ],
+    "min_samples_leaf": [
+      1,
+      2
+    ]
+  },
+  "RF": {
+    "max_depth": [
+      2,
+      4
+    ],
+    "min_samples_leaf": [
+      1,
+      2
+    ]
+  },
+  "GB": {
+    "learning_rate": [
+      0.05,
+      0.1
+    ],
+    "max_depth": [
+      1,
+      2
+    ]
+  },
+  "XGBoost": {
+    "learning_rate": [
+      0.05,
+      0.1
+    ],
+    "max_depth": [
+      1,
+      2
+    ]
+  },
+  "MLP": {
+    "hidden_layer_sizes": [
+      [
+        8
+      ],
+      [
+        16
+      ],
+      [
+        8,
+        8
+      ]
+    ],
+    "alpha": [
+      0.01,
+      0.1
+    ]
+  }
+}
