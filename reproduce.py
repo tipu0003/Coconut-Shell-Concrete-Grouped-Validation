@@ -87,19 +87,19 @@ for x,y,w,h,title,sub,c in [(0.15,2.35,2.75,1.28,'Experimental data','4 mixtures
     ax.add_patch(FancyBboxPatch((x,y),w,h,boxstyle='round,pad=0.04,rounding_size=.12',facecolor=c,edgecolor='#546B79'));ax.text(x+w/2,y+.91,title,ha='center',weight='bold',fontsize=10);ax.text(x+w/2,y+.43,sub,ha='center',va='center',fontsize=8.8)
 for x1,x2 in [(2.9,3.6),(6.4,7.08)]:ax.annotate('',xy=(x2-.03,2.99),xytext=(x1+.03,2.99),arrowprops={'arrowstyle':'->','color':'#546B79','lw':1.5})
 ax.annotate('',xy=(5,1.57),xytext=(5,2.31),arrowprops={'arrowstyle':'->','color':'#546B79','lw':1.5});ax.annotate('',xy=(7.05,.89),xytext=(6.43,.89),arrowprops={'arrowstyle':'->','color':'#546B79','lw':1.5});ax.plot([1.53,1.53,8.45],[.24,.08,.08],color='#546B79',lw=1.2);ax.annotate('',xy=(8.45,.25),xytext=(8.45,.08),arrowprops={'arrowstyle':'->','color':'#546B79'});save(fig,'Fig08_workflow.png')
-fig,ax=plt.subplots(figsize=(8,2.8));ax.set(xlim=(0,6.3),ylim=(0,5.3));ax.axis('off')
+fig,ax=plt.subplots(figsize=(8.6,2.8));ax.set(xlim=(0,7.1),ylim=(0,5.3));ax.axis('off')
 for j,r in enumerate(repl):ax.text(2+j,4.85,f'CS{r}',ha='center',weight='bold')
 for i,r in enumerate(repl):
     y=3.9-i*.83;ax.text(.75,y+.27,f'Outer fold {i+1}',ha='center',va='center',fontsize=9)
     for j in range(4):
         hold=i==j;ax.add_patch(FancyBboxPatch((1.58+j,y),.84,.55,boxstyle='round,pad=.02',facecolor='#D99145' if hold else '#6099B8',edgecolor='white'));ax.text(2+j,y+.275,'Test' if hold else 'Train',ha='center',va='center',color='white',fontsize=9)
-    ax.text(5.57,y+.275,'3 inner folds',ha='center',va='center',fontsize=8.5)
-ax.text(3.15,.4,'Each mixture contributes all three curing ages to one group.',ha='center',fontsize=9.5);save(fig,'Fig09_nested_groups.png')
+    ax.text(6.25,y+.275,'3 inner folds',ha='center',va='center',fontsize=8.5)
+ax.text(3.55,.4,'Each mixture contributes all three curing ages to one group.',ha='center',fontsize=9.5);save(fig,'Fig09_nested_groups.png')
 for t,num in [('CS',10),('FS',11),('STS',12)]:
     fig,ax=plt.subplots(figsize=(6.5,3.5));x=np.arange(4);w=.23
     for j,age in enumerate(ages):
         z=D[D.age_days==age];ax.bar(x+(j-1)*w,z[t],width=w,yerr=z[t+'_SD'],capsize=3,label=f'{age} days',color=colors[j],edgecolor='white',linewidth=.4)
-    ax.set_xticks(x,[f'CS{r}' for r in repl]);ax.set(xlabel='Mixture',ylabel=f'{names[t]} (MPa)');ax.set_ylim(bottom=0);ax.legend(frameon=False,ncol=3,loc='upper left');ax.grid(axis='y',alpha=.18);save(fig,f'Fig{num:02d}_{t}_experimental.png')
+    ax.set_xticks(x,[f'CS{r}' for r in repl]);ax.set(xlabel='Mixture',ylabel=f'{names[t]} (MPa)');ax.set_ylim(0,1.20*max(D[t]+D[t+'_SD']));ax.legend(frameon=False,ncol=3,loc='upper left');ax.grid(axis='y',alpha=.18);save(fig,f'Fig{num:02d}_{t}_experimental.png')
 for t,num in [('STS',13),('FS',14),('CS',15)]:
     fig,axs=plt.subplots(2,4,figsize=(10,5.1),layout='constrained');z=P[P.target==t];lo=min(z.actual.min(),z.predicted.min());hi=max(z.actual.max(),z.predicted.max());d=(hi-lo)*.07;lims=[lo-d,hi+d]
     for ax,n in zip(axs.flat,models):
